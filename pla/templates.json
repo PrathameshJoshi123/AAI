@@ -1,0 +1,113 @@
+{
+  "plant_disease": {
+    "intent": "plant_disease",
+    "keywords": [
+      "disease",
+      "infection",
+      "fungus",
+      "fungal",
+      "spots",
+      "leaf spot",
+      "yellow leaves",
+      "brown leaves",
+      "wilting"
+    ],
+    "response": "Plant diseases can be caused by fungi, bacteria, viruses, pests, or environmental stress. Check the leaves, stems, and soil for visible symptoms. Remove severely affected leaves, improve air circulation, avoid excessive watering, and isolate affected plants when necessary."
+  },
+
+  "watering": {
+    "intent": "watering",
+    "keywords": [
+      "water",
+      "watering",
+      "irrigation",
+      "overwatering",
+      "underwatering",
+      "dry soil"
+    ],
+    "response": "Water the plant when the upper layer of soil becomes dry. Avoid keeping the soil continuously waterlogged because excessive moisture can cause root problems. The exact watering frequency depends on plant type, pot size, soil, temperature, and humidity."
+  },
+
+  "fertilizer": {
+    "intent": "fertilizer",
+    "keywords": [
+      "fertilizer",
+      "fertiliser",
+      "nutrient",
+      "npk",
+      "compost",
+      "manure",
+      "fertilize",
+      "fertilise"
+    ],
+    "response": "Plants require nutrients such as nitrogen, phosphorus, and potassium. Use a suitable fertilizer according to the plant's growth stage and follow the recommended dosage. Avoid excessive fertilizer because it can damage roots and accumulate salts in the soil."
+  },
+
+  "pest_control": {
+    "intent": "pest_control",
+    "keywords": [
+      "pest",
+      "insect",
+      "aphid",
+      "mealybug",
+      "caterpillar",
+      "whitefly",
+      "mites",
+      "insects"
+    ],
+    "response": "Inspect the plant regularly for insects and visible pest damage. Remove heavily affected leaves when appropriate and maintain good plant hygiene. For mild infestations, physical removal and suitable plant-safe treatments may help."
+  },
+
+  "sunlight": {
+    "intent": "sunlight",
+    "keywords": [
+      "sunlight",
+      "sun",
+      "light",
+      "shade",
+      "indirect light",
+      "direct light"
+    ],
+    "response": "Plants require different amounts of light depending on their species. Place the plant where it receives the appropriate amount of sunlight and avoid sudden changes in light exposure. Signs such as weak growth or leaf scorching can indicate unsuitable lighting."
+  },
+
+  "soil": {
+    "intent": "soil",
+    "keywords": [
+      "soil",
+      "potting mix",
+      "potting soil",
+      "drainage",
+      "compost",
+      "soil type"
+    ],
+    "response": "Healthy soil should provide nutrients, moisture retention, aeration, and good drainage. Choose a soil or potting mixture appropriate for the plant and ensure that excess water can drain from the container."
+  },
+
+  "propagation": {
+    "intent": "propagation",
+    "keywords": [
+      "propagation",
+      "propagate",
+      "cutting",
+      "cuttings",
+      "seed",
+      "seeds",
+      "grow from cutting"
+    ],
+    "response": "Plant propagation can be performed using methods such as seeds, stem cuttings, leaf cuttings, division, or other species-specific methods. Select the propagation method according to the plant species and provide suitable moisture, light, and growing conditions."
+  },
+
+  "repotting": {
+    "intent": "repotting",
+    "keywords": [
+      "repot",
+      "repotting",
+      "pot",
+      "root bound",
+      "roots",
+      "transplant"
+    ],
+    "response": "Repot a plant when roots become crowded, drainage becomes poor, or the plant has outgrown its container. Choose a suitable pot with drainage holes and use fresh growing medium. Avoid using an excessively large pot."
+  }
+}
